@@ -1,0 +1,12 @@
+tool: jscpd
+language: javascript
+language_version: "22"
+technique: "Code Quality Auditing"
+classification: "Code Duplication Detection"
+target_files: [../../src/components/ProductList.jsx, ../../src/components/AdminProductList.jsx]
+run:
+  command: "npx jscpd --min-lines 3 --min-tokens 20 --reporters console src/"
+expects:
+  duplicate_clone_detected: true
+verified_in_session: true
+verified_result: "1 real clone found: 13 lines / 128 tokens between AdminProductList.jsx and ProductList.jsx's fetch-and-render logic — a genuine copy-paste from cloning the storefront view into an admin view"

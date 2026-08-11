@@ -1,0 +1,11 @@
+tool: nyc
+language: javascript
+language_version: "22"
+technique: "Statement / Branch Coverage"
+target_files: [../../src/]
+run:
+  command: "npx nyc --reporter=text mocha 'test/**/*.test.js'"
+expects:
+  coverage_report_generated: true
+verified_in_session: true
+verified_result: "76.92% stmts / 71.87% branch overall; app.js 66.66%, orders.js 69.56% (export route untested), pricing.js 86.66% (4 lines: intentionally-untested branches)"

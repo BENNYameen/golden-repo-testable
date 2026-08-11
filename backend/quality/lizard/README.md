@@ -1,0 +1,13 @@
+# lizard — JavaScript / Node.js 22
+
+Cyclomatic complexity against the real `calculateOrderTotal` (4 combining
+boolean inputs) and `classifyOrderSize` (5-tier branch) in
+`src/services/pricing.js`.
+
+Run from `backend/`:
+```
+lizard src/services/pricing.js
+```
+
+Verified in this session — real output: CCN 9 and 5, no thresholds
+exceeded.

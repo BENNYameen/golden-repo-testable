@@ -1,0 +1,8 @@
+{
+  "$schema": "./node_modules/@stryker-mutator/core/schema/stryker-schema.json",
+  "mutate": ["src/pricing.js"],
+  "testRunner": "mocha",
+  "mochaOptions": { "spec": ["test/pricing.test.js"] },
+  "reporters": ["clear-text"],
+  "coverageAnalysis": "perTest"
+}

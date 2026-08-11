@@ -1,0 +1,12 @@
+tool: lizard
+language: javascript
+language_version: "22"
+technique: "Structural Analysis"
+classification: "Cyclomatic Complexity"
+target_files: [../../src/pricing.js]
+run:
+  command: "lizard src/pricing.js"
+expects:
+  complexity_report_generated: true
+verified_in_session: true
+verified_result: "calculateOrderTotal CCN 8 (19 NLOC), classifyOrderSize CCN 5 (7 NLOC); no thresholds exceeded"

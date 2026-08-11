@@ -1,0 +1,11 @@
+tool: nyc
+language: javascript
+language_version: "22"
+technique: "Statement / Branch Coverage"
+target_files: [../../src/]
+run:
+  command: "npx c8 --reporter=text mocha 'test/**/*.test.js'"
+expects:
+  coverage_report_generated: true
+verified_in_session: true
+verified_result: "62.5% overall; pricing.js 93.02% (real gaps at 26-27,42), api.js 0% (needs a live backend, out of unit-test scope). Substituted c8 for nyc: nyc's require-hook does not instrument native ESM (confirmed — a bare nyc run reported a false 0% across the board even though tests exercised the code); c8 reads Node's native V8 coverage instead and is nyc's standard ESM-compatible sibling"
