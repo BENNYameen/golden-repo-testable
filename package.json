@@ -1,0 +1,27 @@
+{
+  "name": "storefront-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "engines": { "node": "18.x" },
+  "scripts": {
+    "start": "node src/app.js",
+    "test": "mocha test/**/*.test.js",
+    "coverage": "nyc mocha test/**/*.test.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "lodash": "4.17.15"
+  },
+  "devDependencies": {
+    "mocha": "^10.7.3",
+    "chai": "^4.5.0",
+    "nyc": "^17.1.0",
+    "supertest": "^7.0.0",
+    "eslint": "^8.57.1",
+    "eslint-plugin-security": "^3.0.1",
+    "eslint-plugin-sonarjs": "^0.25.1",
+    "@stryker-mutator/core": "^8.7.1",
+    "@stryker-mutator/mocha-runner": "^8.7.1"
+  }
+}
